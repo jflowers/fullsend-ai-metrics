@@ -3222,3 +3222,17 @@ date,repo,type,event,number,actor,title,url
 2026-11-24,org,issue,closed_other_external,87,ravelley,"Grant MichaelYochpaz write access to epic-creator-eval",https://github.com/fullsend-ai/org/issues/87
 2026-11-24,org,pr,opened_core,86,waynesun09,"validate #85 dry runs (do not merge)",https://github.com/fullsend-ai/org/pull/86
 2026-11-24,org,pr,reviewed_external,79,mfrancisc,"fix(settings): apply the default-branch baseline to devlake",https://github.com/fullsend-ai/org/pull/79
+2026-11-28,fullsend,pr,reviewed_external,9920,jflowers,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,reviewed_external,9920,jflowers,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,reviewed_external,9920,jflowers,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,reviewed_external,9920,jflowers,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,reviewed_external,9920,jflowers,"fix(sticky): truncate oversized bodies when creating a comment",https://github.com/fullsend-ai/fullsend/pull/9920
+2026-11-28,fullsend,pr,reviewed_external,9919,jflowers,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-11-28,fullsend,pr,reviewed_external,9919,jflowers,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-11-28,fullsend,pr,reviewed_external,9919,jflowers,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-11-28,fullsend,pr,reviewed_external,9918,Benkapner,"docs(jira-poll): say what changes when an adopter upgrades the poller",https://github.com/fullsend-ai/fullsend/pull/9918
+2026-11-28,fullsend,pr,reviewed_external,9917,Benkapner,"ci(jira-poll): add a full-size batch check for the GitHub hand-off",https://github.com/fullsend-ai/fullsend/pull/9917
+2026-11-28,agents,pr,reviewed_external,2199,Benkapner,"docs(#2198): document bot-token GitHub permission lookup limits",https://github.com/fullsend-ai/agents/pull/2199
+2026-11-28,agents,pr,reviewed_external,2186,Benkapner,"fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps",https://github.com/fullsend-ai/agents/pull/2186
+2026-11-28,agents,pr,reviewed_external,2186,Benkapner,"fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps",https://github.com/fullsend-ai/agents/pull/2186
+2026-11-28,agents,pr,reviewed_external,2178,Benkapner,"chore(code): record Jira origin in PR metadata",https://github.com/fullsend-ai/agents/pull/2178
