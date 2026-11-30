@@ -1421,3 +1421,7 @@ date,bot,items_touched,items_reworked,rework_rate
 2026-11-28,github-actions[bot],2,1,0.500
 2026-11-28,github-merge-queue[bot],2,0,0.000
 2026-11-28,__aggregate__,25,20,0.800
+2026-11-29,fullsend-ai-coder[bot],1,1,1.000
+2026-11-29,fullsend-ai-review[bot],3,3,1.000
+2026-11-29,github-actions[bot],1,1,1.000
+2026-11-29,__aggregate__,5,5,1.000

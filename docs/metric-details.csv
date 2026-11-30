@@ -17504,3 +17504,19 @@ date,repo,type,event,number,title,url
 2026-11-28,fullsend,pr,closed,7423,"fix(#7422): bump Tirith pin from 0.4.1 to 0.4.2",https://github.com/fullsend-ai/fullsend/pull/7423
 2026-11-28,fullsend,issue,opened,9923,"Skip re-review dispatch when diff delta after approval is docs-only",https://github.com/fullsend-ai/fullsend/issues/9923
 2026-11-28,fullsend,issue,opened,9922,"A harness built on a stock agent can replace its pre-script but can't add a step before it",https://github.com/fullsend-ai/fullsend/issues/9922
+2026-11-29,fullsend,pr,opened,9926,"chore(deps): update astral-sh/setup-uv action to v6.8.0",https://github.com/fullsend-ai/fullsend/pull/9926
+2026-11-29,fullsend,pr,opened,9925,"feat(#9536)!: resolve Jira started and closed states from status categories",https://github.com/fullsend-ai/fullsend/pull/9925
+2026-11-29,fullsend,pr,opened,9924,"chore(deps): update actions/create-github-app-token action to v3.4.0",https://github.com/fullsend-ai/fullsend/pull/9924
+2026-11-29,fullsend,pr,merged,9921,"chore(deps): update sigstore/cosign-installer action to v4.1.4",https://github.com/fullsend-ai/fullsend/pull/9921
+2026-11-29,fullsend,pr,closed,7404,"docs(#7402): document silent-fallback error swallowing",https://github.com/fullsend-ai/fullsend/pull/7404
+2026-11-29,fullsend,pr,closed,7403,"fix(#7384): skip automatic review-handoff label dispatch",https://github.com/fullsend-ai/fullsend/pull/7403
+2026-11-29,fullsend,pr,closed,7388,"fix(#7387): surface silent risk-assessment omissions",https://github.com/fullsend-ai/fullsend/pull/7388
+2026-11-29,fullsend,pr,closed,7349,"fix(#7346): post file-level review comments via comments API",https://github.com/fullsend-ai/fullsend/pull/7349
+2026-11-29,fullsend,issue,opened,9930,"jira poller: duplicate triage pipelines started",https://github.com/fullsend-ai/fullsend/issues/9930
+2026-11-29,fullsend,issue,opened,9928,"Context scan on base branch creates unrecoverable deadlock when main has critical findings",https://github.com/fullsend-ai/fullsend/issues/9928
+2026-11-29,fullsend,issue,opened,9927,"Context scan should support path exclusions to unblock repos with intentional attack examples",https://github.com/fullsend-ai/fullsend/issues/9927
+2026-11-29,.fullsend,pr,opened,{,"",
+2026-11-29,.fullsend,pr,opened,"message": "API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID CC15:35AC35:1FD157B:642F620:6B0DB618 and timestamp 2026-11-30 17:44:56 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\/\/docs.github.com\/en\/site-policy\/github-terms\/github-terms-of-service)",,"",
+2026-11-29,.fullsend,pr,opened,"documentation_url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",,"",
+2026-11-29,.fullsend,pr,opened,"status": "403","",
+2026-11-29,.fullsend,pr,opened,},"",
