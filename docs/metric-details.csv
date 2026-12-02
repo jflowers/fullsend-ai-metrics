@@ -17520,3 +17520,64 @@ date,repo,type,event,number,title,url
 2026-11-29,.fullsend,pr,opened,"documentation_url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",,"",
 2026-11-29,.fullsend,pr,opened,"status": "403","",
 2026-11-29,.fullsend,pr,opened,},"",
+2026-12-01,coverport,pr,opened,197,"chore(tekton): remove the committed PipelineRuns",https://github.com/fullsend-ai/coverport/pull/197
+2026-12-01,coverport,pr,merged,197,"chore(tekton): remove the committed PipelineRuns",https://github.com/fullsend-ai/coverport/pull/197
+2026-12-01,coverport,pr,merged,194,"chore: update fullsend per-repo installation",https://github.com/fullsend-ai/coverport/pull/194
+2026-12-01,coverport,issue,opened,198,"Retire the in-repo Konflux PipelineRuns",https://github.com/fullsend-ai/coverport/issues/198
+2026-12-01,fullsend,pr,opened,9999,"build(#9997): bump pi-inference-gateway to v0.3.1 in the sandbox image",https://github.com/fullsend-ai/fullsend/pull/9999
+2026-12-01,fullsend,pr,opened,9998,"fix(#9992): grant review role contents:write to resolve threads",https://github.com/fullsend-ai/fullsend/pull/9998
+2026-12-01,fullsend,pr,opened,9996,"fix(#9994): tell V2 codex parents to re-wait after a timeout",https://github.com/fullsend-ai/fullsend/pull/9996
+2026-12-01,fullsend,pr,opened,9995,"fix(#1356): skip unchanged re-review after a stale-dismissed approval",https://github.com/fullsend-ai/fullsend/pull/9995
+2026-12-01,fullsend,pr,opened,9991,"fix(runtime)!: stop the launch when hooks are on and the agent user owns /",https://github.com/fullsend-ai/fullsend/pull/9991
+2026-12-01,fullsend,pr,opened,9986,"fix(#9517)!: remove the sticky history folding and keep_history",https://github.com/fullsend-ai/fullsend/pull/9986
+2026-12-01,fullsend,pr,opened,9984,"fix(#9012): redact the Claude tool summary before cutting it",https://github.com/fullsend-ai/fullsend/pull/9984
+2026-12-01,fullsend,pr,opened,9983,"fix(#9982): poll Jira through an explicit connections.jira",https://github.com/fullsend-ai/fullsend/pull/9983
+2026-12-01,fullsend,pr,opened,9978,"feat(jirapoll): make the backfill window's length a setting",https://github.com/fullsend-ai/fullsend/pull/9978
+2026-12-01,fullsend,pr,opened,9977,"fix(dispatch)!: cut stage checks per event from six to two and stop skipped ones hiding reviews",https://github.com/fullsend-ai/fullsend/pull/9977
+2026-12-01,fullsend,pr,opened,9975,"fix(#9973)!: validate normalized event enums against v1 schema",https://github.com/fullsend-ai/fullsend/pull/9975
+2026-12-01,fullsend,pr,opened,9974,"fix(#9968): apply fullsend-no-fix from /fs-fix-stop on GitLab",https://github.com/fullsend-ai/fullsend/pull/9974
+2026-12-01,fullsend,pr,opened,9967,"fix(deps): update module github.com/charmbracelet/lipgloss to v1.1.1",https://github.com/fullsend-ai/fullsend/pull/9967
+2026-12-01,fullsend,pr,merged,9996,"fix(#9994): tell V2 codex parents to re-wait after a timeout",https://github.com/fullsend-ai/fullsend/pull/9996
+2026-12-01,fullsend,pr,merged,9991,"fix(runtime)!: stop the launch when hooks are on and the agent user owns /",https://github.com/fullsend-ai/fullsend/pull/9991
+2026-12-01,fullsend,pr,merged,9951,"fix(#9944): keep author values in json_field redaction",https://github.com/fullsend-ai/fullsend/pull/9951
+2026-12-01,fullsend,pr,merged,9945,"feat(#9904)!: define connection-scoped Jira credential secret names",https://github.com/fullsend-ai/fullsend/pull/9945
+2026-12-01,fullsend,pr,merged,9941,"fix(#9722): bound entity CEL input and evaluation work",https://github.com/fullsend-ai/fullsend/pull/9941
+2026-12-01,fullsend,pr,merged,9940,"refactor(#9902): port runtime and CLI tracker consumers to canonical connections",https://github.com/fullsend-ai/fullsend/pull/9940
+2026-12-01,fullsend,pr,merged,9939,"feat(#9903)!: drive repos Jira polling and safety from canonical connections",https://github.com/fullsend-ai/fullsend/pull/9939
+2026-12-01,fullsend,pr,merged,9891,"feat(#9868)!: run agents on Forgejo with FORGEJO_TOKEN",https://github.com/fullsend-ai/fullsend/pull/9891
+2026-12-01,fullsend,pr,merged,9862,"fix(#9850): keep the tail of over-long validation feedback",https://github.com/fullsend-ai/fullsend/pull/9862
+2026-12-01,fullsend,pr,merged,9831,"fix(#9503)!: dispatch built-in agents from Jira without registration",https://github.com/fullsend-ai/fullsend/pull/9831
+2026-12-01,fullsend,pr,merged,9628,"docs(adr): clarify when to file a decision record",https://github.com/fullsend-ai/fullsend/pull/9628
+2026-12-01,fullsend,pr,merged,9214,"feat(cli): add e2e authorization check command (2/3)",https://github.com/fullsend-ai/fullsend/pull/9214
+2026-12-01,fullsend,pr,closed,7194,"docs(#839): document single-file lint and type-check commands",https://github.com/fullsend-ai/fullsend/pull/7194
+2026-12-01,fullsend,pr,closed,7180,"fix(#445): strip NFKC-reconstructed escapes to a fixpoint",https://github.com/fullsend-ai/fullsend/pull/7180
+2026-12-01,fullsend,pr,closed,7046,"ci(#7045): add security-hook pytest suite to script-test target",https://github.com/fullsend-ai/fullsend/pull/7046
+2026-12-01,fullsend,issue,opened,9997,"sandbox: bump pi-inference-gateway to v0.3.1",https://github.com/fullsend-ai/fullsend/issues/9997
+2026-12-01,fullsend,issue,opened,9994,"codex: V2 dispatch note should say to call wait_agent again after a timeout",https://github.com/fullsend-ai/fullsend/issues/9994
+2026-12-01,fullsend,issue,opened,9993,"runtime: follow-ups for the non-root agent user stop (#9991)",https://github.com/fullsend-ai/fullsend/issues/9993
+2026-12-01,fullsend,issue,opened,9992,"Review-role installation token gets FORBIDDEN on resolveReviewThread despite pull_requests: write",https://github.com/fullsend-ai/fullsend/issues/9992
+2026-12-01,fullsend,issue,opened,9990,"Mint service returns HTTP 422 for review-role tokens on osidb-bindings, blocking all review agent runs",https://github.com/fullsend-ai/fullsend/issues/9990
+2026-12-01,fullsend,issue,opened,9989,"dispatch/Fix: policy skips from check-fix-eligibility fail the check with a red X",https://github.com/fullsend-ai/fullsend/issues/9989
+2026-12-01,fullsend,issue,opened,9988,"Jira poll should honor the configured Forgejo agent-definition source",https://github.com/fullsend-ai/fullsend/issues/9988
+2026-12-01,fullsend,issue,opened,9987,"jiramock and activity-filter tests: sleep in the writer loop, pin the 1 s gap boundary",https://github.com/fullsend-ai/fullsend/issues/9987
+2026-12-01,fullsend,issue,opened,9985,"Skip review dispatch on synchronize events when PR has ready-for-merge label",https://github.com/fullsend-ai/fullsend/issues/9985
+2026-12-01,fullsend,issue,opened,9982,"Allow explicit default Jira connection to use existing polling credentials",https://github.com/fullsend-ai/fullsend/issues/9982
+2026-12-01,fullsend,issue,opened,9980,"Resolve Jira connection credentials through Vault",https://github.com/fullsend-ai/fullsend/issues/9980
+2026-12-01,fullsend,issue,opened,9976,"Regression: pre-commit gate golangci-lint Go version mismatch recurred after #2060 fix",https://github.com/fullsend-ai/fullsend/issues/9976
+2026-12-01,fullsend,issue,opened,9973,"Align Go Normalized Event validation with v1 schema",https://github.com/fullsend-ai/fullsend/issues/9973
+2026-12-01,fullsend,issue,opened,9972,"Status comment shows ""Terminated"" when only the OIDC completion-status posting fails",https://github.com/fullsend-ai/fullsend/issues/9972
+2026-12-01,fullsend,issue,opened,9971,"Escalate security-labeled PRs that lack human engagement after repeated review cycles",https://github.com/fullsend-ai/fullsend/issues/9971
+2026-12-01,fullsend,issue,opened,9970,"Surface sandbox bootstrap failure as root-cause error instead of cascading to UploadFile path error",https://github.com/fullsend-ai/fullsend/issues/9970
+2026-12-01,fullsend,issue,opened,9969,"Suppress ""missed initial PR creation window"" warning when review trigger is manual-only",https://github.com/fullsend-ai/fullsend/issues/9969
+2026-12-01,fullsend,issue,opened,9968,"gitlab: /fs-fix-stop didn't stop",https://github.com/fullsend-ai/fullsend/issues/9968
+2026-12-01,fullsend,issue,opened,9966,"Implement descriptor-driven planning workloads in epic-creator (ADR 0166)",https://github.com/fullsend-ai/fullsend/issues/9966
+2026-12-01,fullsend,issue,closed,9994,"codex: V2 dispatch note should say to call wait_agent again after a timeout",https://github.com/fullsend-ai/fullsend/issues/9994
+2026-12-01,fullsend,issue,closed,9944,"Post-agent json_field sanitizer masks `author` fields, so codex child results lose their sender field in transcripts",https://github.com/fullsend-ai/fullsend/issues/9944
+2026-12-01,fullsend,issue,closed,9902,"Port runtime and CLI tracker consumers to canonical connections",https://github.com/fullsend-ai/fullsend/issues/9902
+2026-12-01,fullsend,issue,closed,9874,"Add a schema checking lint for `repos.yaml`",https://github.com/fullsend-ai/fullsend/issues/9874
+2026-12-01,fullsend,issue,closed,9868,"Run Fullsend agents on Forgejo with FORGEJO_TOKEN",https://github.com/fullsend-ai/fullsend/issues/9868
+2026-12-01,fullsend,issue,closed,9850,"Validation retry",https://github.com/fullsend-ai/fullsend/issues/9850
+2026-12-01,fullsend,issue,closed,9722,"Bound entity CEL input and evaluation work before production use",https://github.com/fullsend-ai/fullsend/issues/9722
+2026-12-01,fullsend,issue,closed,9503,"jira-poll: dispatches nothing unless agents are registered in config, and the installer registers none",https://github.com/fullsend-ai/fullsend/issues/9503
+2026-12-01,fullsend,issue,closed,1422,"Deduplicate review runs when PR is rebased multiple times in quick succession",https://github.com/fullsend-ai/fullsend/issues/1422
+2026-12-01,rfe-creator,pr,opened,330,"Release 0.5.2: readers compare a stored type as written (AISDLC-856)",https://github.com/fullsend-ai/rfe-creator/pull/330
