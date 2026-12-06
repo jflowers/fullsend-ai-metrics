@@ -17635,3 +17635,6 @@ date,repo,type,event,number,title,url
 2026-12-02,jira-gateway,pr,opened,3,"chore: let Writers approve pull requests",https://github.com/fullsend-ai/jira-gateway/pull/3
 2026-12-02,jira-gateway,pr,opened,2,"ci: allow fullsend reusable workflows at a branch ref in pinact",https://github.com/fullsend-ai/jira-gateway/pull/2
 2026-12-02,jira-gateway,issue,opened,1,"CI lint fails on main: pinact rejects the managed fullsend workflows",https://github.com/fullsend-ai/jira-gateway/issues/1
+2026-12-05,fullsend,pr,opened,10122,"docs(adr): adopt fs:<agent>:<purpose> default agent label convention",https://github.com/fullsend-ai/fullsend/pull/10122
+2026-12-05,fullsend,pr,closed,6601,"docs(#6599): add scheduled agent example guide",https://github.com/fullsend-ai/fullsend/pull/6601
+2026-12-05,fullsend,issue,opened,10123,"Verify the release signature before action.yml and install-fullsend-cli run a downloaded CLI",https://github.com/fullsend-ai/fullsend/issues/10123
