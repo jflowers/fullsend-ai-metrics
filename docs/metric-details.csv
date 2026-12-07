@@ -17638,3 +17638,14 @@ date,repo,type,event,number,title,url
 2026-12-05,fullsend,pr,opened,10122,"docs(adr): adopt fs:<agent>:<purpose> default agent label convention",https://github.com/fullsend-ai/fullsend/pull/10122
 2026-12-05,fullsend,pr,closed,6601,"docs(#6599): add scheduled agent example guide",https://github.com/fullsend-ai/fullsend/pull/6601
 2026-12-05,fullsend,issue,opened,10123,"Verify the release signature before action.yml and install-fullsend-cli run a downloaded CLI",https://github.com/fullsend-ai/fullsend/issues/10123
+2026-12-06,fullsend,pr,opened,10128,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-06,fullsend,pr,opened,10125,"feat(#10124): add a fullsend-no-review pause label",https://github.com/fullsend-ai/fullsend/pull/10125
+2026-12-06,fullsend,pr,merged,9827,"docs(adr): give agents context about enabled peers",https://github.com/fullsend-ai/fullsend/pull/9827
+2026-12-06,fullsend,pr,merged,9263,"docs(adr): adopt Sigstore keyless contribution identity",https://github.com/fullsend-ai/fullsend/pull/9263
+2026-12-06,fullsend,issue,opened,10130,"pad-e2e-org-repos: correct the admin:org scope attribution and add post-run scope removal",https://github.com/fullsend-ai/fullsend/issues/10130
+2026-12-06,fullsend,issue,opened,10129,"pad-e2e-org-repos: gh test stub ignores --silent and -F/-f field types",https://github.com/fullsend-ai/fullsend/issues/10129
+2026-12-06,fullsend,issue,opened,10127,"GitLab code runs get a shallow, single-branch clone, so work on another branch needs sandbox fetches",https://github.com/fullsend-ai/fullsend/issues/10127
+2026-12-06,fullsend,issue,opened,10126,"Triage agent token lacks pull_requests:read, so the triage Existing-PR gate cannot be enforced",https://github.com/fullsend-ai/fullsend/issues/10126
+2026-12-06,fullsend,issue,opened,10124,"review: add a `fullsend-no-review` label to pause automatic reviews on a PR",https://github.com/fullsend-ai/fullsend/issues/10124
+2026-12-06,rfe-creator,pr,opened,335,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
+2026-12-06,rfe-creator,issue,opened,334,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334

@@ -2535,3 +2535,5 @@ date,repo,number,title,pr_type,fix_source,issue_number,issue_author,url
 2026-12-02,agents,2225,feat(#1954): read the immediate Jira parent issue in code runs,feat,,,,https://github.com/fullsend-ai/agents/pull/2225
 2026-12-02,agents,2193,fix(#2192): mask the review token only on GitHub Actions,fix,core,2192,ascerra,https://github.com/fullsend-ai/agents/pull/2193
 2026-12-02,agents,2186,fix(#2105): set GIT_SSL_CAINFO as data the env reader keeps,fix,bot,2105,fullsend-ai-triage[bot],https://github.com/fullsend-ai/agents/pull/2186
+2026-12-06,fullsend,9827,docs(adr): give agents context about enabled peers,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9827
+2026-12-06,fullsend,9263,docs(adr): adopt Sigstore keyless contribution identity,docs,,,,https://github.com/fullsend-ai/fullsend/pull/9263
