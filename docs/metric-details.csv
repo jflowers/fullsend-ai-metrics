@@ -17649,3 +17649,46 @@ date,repo,type,event,number,title,url
 2026-12-06,fullsend,issue,opened,10124,"review: add a `fullsend-no-review` label to pause automatic reviews on a PR",https://github.com/fullsend-ai/fullsend/issues/10124
 2026-12-06,rfe-creator,pr,opened,335,"fix: keep context checkouts outside the target repository (#334)",https://github.com/fullsend-ai/rfe-creator/pull/335
 2026-12-06,rfe-creator,issue,opened,334,"pre-script leaves nested Git checkouts under .context/, which fullsend 0.58.0 rejects before upload",https://github.com/fullsend-ai/rfe-creator/issues/334
+2026-12-07,fullsend,pr,opened,10148,"fix(#10145): record refused GitLab slash commands so they stay refused",https://github.com/fullsend-ai/fullsend/pull/10148
+2026-12-07,fullsend,pr,opened,10147,"fix(#10142): check Claude subagents config before sandbox creation",https://github.com/fullsend-ai/fullsend/pull/10147
+2026-12-07,fullsend,pr,opened,10144,"docs(release): cover repin, runner image, docs site and carry-ins",https://github.com/fullsend-ai/fullsend/pull/10144
+2026-12-07,fullsend,pr,opened,10140,"feat(#10006): mark a cost the runtime did not report",https://github.com/fullsend-ai/fullsend/pull/10140
+2026-12-07,fullsend,pr,opened,10137,"feat(issues): move issues between GitHub and GitLab repositories",https://github.com/fullsend-ai/fullsend/pull/10137
+2026-12-07,fullsend,pr,opened,10135,"feat(#10132): add tracker-agnostic issue label commands",https://github.com/fullsend-ai/fullsend/pull/10135
+2026-12-07,fullsend,pr,opened,10134,"feat(#9903)!: poll Jira sources without agent bindings and expose canonical config",https://github.com/fullsend-ai/fullsend/pull/10134
+2026-12-07,fullsend,pr,opened,10133,"feat(#10131)!: enforce allowed_targets for all issues create trackers",https://github.com/fullsend-ai/fullsend/pull/10133
+2026-12-07,fullsend,pr,merged,10135,"feat(#10132): add tracker-agnostic issue label commands",https://github.com/fullsend-ai/fullsend/pull/10135
+2026-12-07,fullsend,pr,merged,10134,"feat(#9903)!: poll Jira sources without agent bindings and expose canonical config",https://github.com/fullsend-ai/fullsend/pull/10134
+2026-12-07,fullsend,pr,merged,10133,"feat(#10131)!: enforce allowed_targets for all issues create trackers",https://github.com/fullsend-ai/fullsend/pull/10133
+2026-12-07,fullsend,pr,merged,9919,"test: make permission tests pass as root and stop using host paths",https://github.com/fullsend-ai/fullsend/pull/9919
+2026-12-07,fullsend,pr,merged,9854,"refactor(jirapoll): return an issue's records with its checkpoint as one unit",https://github.com/fullsend-ai/fullsend/pull/9854
+2026-12-07,fullsend,pr,merged,9741,"fix(#9727): scan source=api pipelines for unrelated GitLab work",https://github.com/fullsend-ai/fullsend/pull/9741
+2026-12-07,fullsend,pr,merged,9420,"chore(#9414): add a script to pad pool orgs with filler repos",https://github.com/fullsend-ai/fullsend/pull/9420
+2026-12-07,fullsend,pr,closed,9833,"wip: work saved from fullsend-ai@flamingo/fullsend",https://github.com/fullsend-ai/fullsend/pull/9833
+2026-12-07,fullsend,pr,closed,9381,"docs(adr): ADR 0171, review fork PRs through /fs-review until the poll and its trigger are decided",https://github.com/fullsend-ai/fullsend/pull/9381
+2026-12-07,fullsend,pr,closed,7991,"docs(#7990): fix stale WIF/credential-file refs in agent guide",https://github.com/fullsend-ai/fullsend/pull/7991
+2026-12-07,fullsend,issue,opened,10152,"Control job templates state wrong GitLab default clone depth (20 for projects created on 14.7+, not 50)",https://github.com/fullsend-ai/fullsend/issues/10152
+2026-12-07,fullsend,issue,opened,10151,"reusable-dispatch: avoid cancelling in-flight review runs when a push does not alter PR code diff against base",https://github.com/fullsend-ai/fullsend/issues/10151
+2026-12-07,fullsend,issue,opened,10150,"Harness env validation does not support ${VAR:-default} / ${VAR-default}; defaulted refs are treated as required",https://github.com/fullsend-ai/fullsend/issues/10150
+2026-12-07,fullsend,issue,opened,10149,"Pictures in issues and pull requests: what's missing before agents can draw and rely on them",https://github.com/fullsend-ai/fullsend/issues/10149
+2026-12-07,fullsend,issue,opened,10146,"gitlab webhook: pushes to an open MR are never routed on the fast path; re-review waits for the events poll",https://github.com/fullsend-ai/fullsend/issues/10146
+2026-12-07,fullsend,issue,opened,10145,"gitlab poll: a refused slash command is re-evaluated every poll and runs later when the configuration changes",https://github.com/fullsend-ai/fullsend/issues/10145
+2026-12-07,fullsend,issue,opened,10143,"Jira: remove the label of a refused request (ADR 0096)",https://github.com/fullsend-ai/fullsend/issues/10143
+2026-12-07,fullsend,issue,opened,10142,"config: repos install accepts subagents.default for an agent with no personas; the Claude run fails later",https://github.com/fullsend-ai/fullsend/issues/10142
+2026-12-07,fullsend,issue,opened,10141,"fix(dispatch): event payload dropped when a comment matches a masked secret",https://github.com/fullsend-ai/fullsend/issues/10141
+2026-12-07,fullsend,issue,opened,10139,"Review runs fail when sub-agent prompts are excessively large",https://github.com/fullsend-ai/fullsend/issues/10139
+2026-12-07,fullsend,issue,opened,10138,"Accurate PR status indicators for slash-command-triggered workflows",https://github.com/fullsend-ai/fullsend/issues/10138
+2026-12-07,fullsend,issue,opened,10136,"Agent runtime: fail fast on repeated identical stream drops and investigate ~2 min stream cut on large single generations",https://github.com/fullsend-ai/fullsend/issues/10136
+2026-12-07,fullsend,issue,opened,10132,"issues: add idempotent authorized label add/remove commands",https://github.com/fullsend-ai/fullsend/issues/10132
+2026-12-07,fullsend,issue,opened,10131,"issues create: enforce allowed_targets for all trackers",https://github.com/fullsend-ai/fullsend/issues/10131
+2026-12-07,fullsend,issue,closed,10141,"fix(dispatch): event payload dropped when a comment matches a masked secret",https://github.com/fullsend-ai/fullsend/issues/10141
+2026-12-07,fullsend,issue,closed,10132,"issues: add idempotent authorized label add/remove commands",https://github.com/fullsend-ai/fullsend/issues/10132
+2026-12-07,fullsend,issue,closed,10131,"issues create: enforce allowed_targets for all trackers",https://github.com/fullsend-ai/fullsend/issues/10131
+2026-12-07,fullsend,issue,closed,9903,"Port fullsend repos lifecycle to canonical tracker connections",https://github.com/fullsend-ai/fullsend/issues/9903
+2026-12-07,fullsend,issue,closed,9727,"gitlab: the unrelated-work check never evaluates source=api, the route the poll job dispatches the agent through",https://github.com/fullsend-ai/fullsend/issues/9727
+2026-12-07,fullsend,issue,closed,7990,"docs: building-custom-agents describes WIF/prepare-credentials steps and an env file that no longer exist",https://github.com/fullsend-ai/fullsend/issues/7990
+2026-12-07,rfe-creator,pr,opened,338,"fix(#336): choose architecture version by pointer, numerically",https://github.com/fullsend-ai/rfe-creator/pull/338
+2026-12-07,rfe-creator,pr,opened,337,"rfe-creator.yaml sets the default type and the project of interactive runs (AISDLC-947)",https://github.com/fullsend-ai/rfe-creator/pull/337
+2026-12-07,rfe-creator,issue,opened,336,"fetch-architecture-context.sh: pick the newest release numerically and allow an explicit version override",https://github.com/fullsend-ai/rfe-creator/issues/336
+2026-12-07,org,pr,opened,117,"chore: onboard pi-vulnerability-management-workbench",https://github.com/fullsend-ai/org/pull/117
+2026-12-07,org,pr,merged,117,"chore: onboard pi-vulnerability-management-workbench",https://github.com/fullsend-ai/org/pull/117
