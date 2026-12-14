@@ -1476,3 +1476,8 @@ date,bot,items_touched,items_reworked,rework_rate
 2026-12-12,qodo-code-review[bot],9,9,1.000
 2026-12-12,renovate-fullsend[bot],5,5,1.000
 2026-12-12,__aggregate__,273,191,0.700
+2026-12-13,fullsend-ai-coder[bot],4,3,0.750
+2026-12-13,fullsend-ai-review[bot],5,5,1.000
+2026-12-13,fullsend-ai-triage[bot],2,2,1.000
+2026-12-13,github-actions[bot],1,0,0.000
+2026-12-13,__aggregate__,12,10,0.833
