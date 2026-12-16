@@ -18110,3 +18110,96 @@ date,repo,type,event,number,title,url
 2026-12-13,fullsend,issue,closed,2711,"gitlab: detect agent pipelines that fail before the job runs, notify, and retry up to twice",https://github.com/fullsend-ai/fullsend/issues/2711
 2026-12-13,fullsend,issue,closed,2511,"Address review findings from ADR-0045 Phase 4 PR 2 (#2447)",https://github.com/fullsend-ai/fullsend/issues/2511
 2026-12-13,fullsend,issue,closed,1626,"Code agent should enforce gitlint title-length limit before pushing",https://github.com/fullsend-ai/fullsend/issues/1626
+2026-12-15,coverport,pr,opened,212,"chore: update codeowners",https://github.com/fullsend-ai/coverport/pull/212
+2026-12-15,coverport,pr,opened,211,"docs: note that the Go module path stays github.com/konflux-ci/coverport",https://github.com/fullsend-ai/coverport/pull/211
+2026-12-15,coverport,pr,opened,210,"chore: point CODEOWNERS at fullsend-ai maintainers",https://github.com/fullsend-ai/coverport/pull/210
+2026-12-15,coverport,pr,merged,210,"chore: point CODEOWNERS at fullsend-ai maintainers",https://github.com/fullsend-ai/coverport/pull/210
+2026-12-15,coverport,pr,closed,211,"docs: note that the Go module path stays github.com/konflux-ci/coverport",https://github.com/fullsend-ai/coverport/pull/211
+2026-12-15,coverport,issue,closed,209,"Replace stale @konflux-ci/konflux-devprod-team in CODEOWNERS after the transfer to fullsend-ai",https://github.com/fullsend-ai/coverport/issues/209
+2026-12-15,fullsend,pr,opened,10558,"fix(#10557): name the rule a GitLab service account email breaks",https://github.com/fullsend-ai/fullsend/pull/10558
+2026-12-15,fullsend,pr,opened,10548,"feat(repos): show variable values in the install dry run",https://github.com/fullsend-ai/fullsend/pull/10548
+2026-12-15,fullsend,pr,opened,10547,"feat(#9886): warn about legacy tracker configuration on every load",https://github.com/fullsend-ai/fullsend/pull/10547
+2026-12-15,fullsend,pr,opened,10544,"fix(scaffold)!: clear git TLS, helper and trace settings in GitLab jobs",https://github.com/fullsend-ai/fullsend/pull/10544
+2026-12-15,fullsend,pr,opened,10543,"fix(action)!: install jsonschema where an isolated python3 can import it",https://github.com/fullsend-ai/fullsend/pull/10543
+2026-12-15,fullsend,pr,opened,10541,"fix(#10539): treat unreadable GitLab fork sources as fork MRs",https://github.com/fullsend-ai/fullsend/pull/10541
+2026-12-15,fullsend,pr,opened,10538,"fix(#10537): pull public sandbox images in fullsend prepare",https://github.com/fullsend-ai/fullsend/pull/10538
+2026-12-15,fullsend,pr,opened,10536,"feat(#10529): add --json output to repos install",https://github.com/fullsend-ai/fullsend/pull/10536
+2026-12-15,fullsend,pr,opened,10531,"test(#10376): reach OpenBao through a per-run named Cloudflare tunnel",https://github.com/fullsend-ai/fullsend/pull/10531
+2026-12-15,fullsend,pr,opened,10530,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,pr,opened,10526,"docs(#10525): count objection withdrawals posted after /fs-code",https://github.com/fullsend-ai/fullsend/pull/10526
+2026-12-15,fullsend,pr,opened,10524,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-15,fullsend,pr,opened,10522,"fix(runtime): redact Claude, pi and OpenCode transcripts at download",https://github.com/fullsend-ai/fullsend/pull/10522
+2026-12-15,fullsend,pr,opened,10520,"fix(#10519): send Jira write-ID property as a JSON object",https://github.com/fullsend-ai/fullsend/pull/10520
+2026-12-15,fullsend,pr,opened,10514,"feat(#10512): resolve pinned config schema anonymously without a GitHub client",https://github.com/fullsend-ai/fullsend/pull/10514
+2026-12-15,fullsend,pr,opened,10511,"ci(#10304): move the emulator pin to 2026.12.15 and drop the loopback stopgap",https://github.com/fullsend-ai/fullsend/pull/10511
+2026-12-15,fullsend,pr,opened,10510,"fix(#10508): close small gaps in the secret redaction patterns",https://github.com/fullsend-ai/fullsend/pull/10510
+2026-12-15,fullsend,pr,merged,10520,"fix(#10519): send Jira write-ID property as a JSON object",https://github.com/fullsend-ai/fullsend/pull/10520
+2026-12-15,fullsend,pr,merged,10504,"fix(#10503): run runner:latest in control jobs until control:latest exists",https://github.com/fullsend-ai/fullsend/pull/10504
+2026-12-15,fullsend,pr,merged,10497,"fix(runtime): keep agent CLI debug output and stderr redacted",https://github.com/fullsend-ai/fullsend/pull/10497
+2026-12-15,fullsend,pr,merged,10489,"docs(#10487): point role requests to Making your case",https://github.com/fullsend-ai/fullsend/pull/10489
+2026-12-15,fullsend,pr,merged,10470,"ci(#545): install only wrangler in the site deploy job",https://github.com/fullsend-ai/fullsend/pull/10470
+2026-12-15,fullsend,pr,merged,10435,"chore: expand .gitignore with missing patterns (#841)",https://github.com/fullsend-ai/fullsend/pull/10435
+2026-12-15,fullsend,pr,merged,10430,"fix(#9746)!: send each Jira poll record as a workflow_dispatch event",https://github.com/fullsend-ai/fullsend/pull/10430
+2026-12-15,fullsend,pr,merged,10422,"test(#10403): move jirapoll time-limit tests and fake their clock",https://github.com/fullsend-ai/fullsend/pull/10422
+2026-12-15,fullsend,pr,merged,10421,"test(#10392): build Jira label-added test events from an example",https://github.com/fullsend-ai/fullsend/pull/10421
+2026-12-15,fullsend,pr,merged,10411,"docs(#10406): describe the cycle-time-limit failure in the Jira guide",https://github.com/fullsend-ai/fullsend/pull/10411
+2026-12-15,fullsend,pr,merged,10128,"feat(#9885): add repos migrate-tracker for legacy tracker settings",https://github.com/fullsend-ai/fullsend/pull/10128
+2026-12-15,fullsend,pr,merged,9999,"build(#9997): bump pi-inference-gateway to v0.3.1 in the sandbox image",https://github.com/fullsend-ai/fullsend/pull/9999
+2026-12-15,fullsend,pr,merged,9390,"docs(#9389): ADR 0172, let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/9390
+2026-12-15,fullsend,pr,closed,10530,"ci(e2e): wire named Cloudflare tunnel credentials",https://github.com/fullsend-ai/fullsend/pull/10530
+2026-12-15,fullsend,issue,opened,10557,"gitlab: clarify inference.service_account account checks",https://github.com/fullsend-ai/fullsend/issues/10557
+2026-12-15,fullsend,issue,opened,10556,"repos status ignores `ActualSensitive` and prints masked GitLab variable values",https://github.com/fullsend-ai/fullsend/issues/10556
+2026-12-15,fullsend,issue,opened,10555,"FakeClient.CreateOrUpdateRepoVariable drops masked metadata that live GitLab preserves across updates",https://github.com/fullsend-ai/fullsend/issues/10555
+2026-12-15,fullsend,issue,opened,10554,"Support remote MCP servers across Fullsend runtimes",https://github.com/fullsend-ai/fullsend/issues/10554
+2026-12-15,fullsend,issue,opened,10553,"Multiline variable values can break dry-run output and workflow summaries",https://github.com/fullsend-ai/fullsend/issues/10553
+2026-12-15,fullsend,issue,opened,10552,"Dry-run previews can republish fleet values through the advisory workflow",https://github.com/fullsend-ai/fullsend/issues/10552
+2026-12-15,fullsend,issue,opened,10551,"docs: dry-run value preview documentation overstates coverage",https://github.com/fullsend-ai/fullsend/issues/10551
+2026-12-15,fullsend,issue,opened,10550,"Dry runs can expose credentials embedded in FULLSEND_MINT_URL values",https://github.com/fullsend-ai/fullsend/issues/10550
+2026-12-15,fullsend,issue,opened,10549,"Shim drops slash commands whose comment body starts with whitespace",https://github.com/fullsend-ai/fullsend/issues/10549
+2026-12-15,fullsend,issue,opened,10546,"Clear git TLS, helper and trace settings in GitLab job scripts",https://github.com/fullsend-ai/fullsend/issues/10546
+2026-12-15,fullsend,issue,opened,10545,"GitLab job git settings: doc clarifications and small list additions",https://github.com/fullsend-ai/fullsend/issues/10545
+2026-12-15,fullsend,issue,opened,10542,"Install jsonschema where an isolated python3 can import it",https://github.com/fullsend-ai/fullsend/issues/10542
+2026-12-15,fullsend,issue,opened,10540,"Closed-PR routing reads config from the PR's stale base SHA, and the startup-failure reporter exits 1 in recommended private-repo settings",https://github.com/fullsend-ai/fullsend/issues/10540
+2026-12-15,fullsend,issue,opened,10539,"gitlab: MRs from a fork the poller can't read get no review after opening (/fs-review denied, retro skipped, poll fails)",https://github.com/fullsend-ai/fullsend/issues/10539
+2026-12-15,fullsend,issue,opened,10537,"prepare: pre-pull public sandbox images instead of skipping the local pull",https://github.com/fullsend-ai/fullsend/issues/10537
+2026-12-15,fullsend,issue,opened,10535,"agent update: re-pin the default sandbox image of a harness that agent new created",https://github.com/fullsend-ai/fullsend/issues/10535
+2026-12-15,fullsend,issue,opened,10534,"agent update: accept a tag, and update every agent in one run",https://github.com/fullsend-ai/fullsend/issues/10534
+2026-12-15,fullsend,issue,opened,10533,"agent list: add --json output",https://github.com/fullsend-ai/fullsend/issues/10533
+2026-12-15,fullsend,issue,opened,10532,"repos install: select only the repositories whose configuration changed",https://github.com/fullsend-ai/fullsend/issues/10532
+2026-12-15,fullsend,issue,opened,10529,"repos install: add --json output, also for --dry-run",https://github.com/fullsend-ai/fullsend/issues/10529
+2026-12-15,fullsend,issue,opened,10528,"repos install: the update PR body does not say what the PR changes",https://github.com/fullsend-ai/fullsend/issues/10528
+2026-12-15,fullsend,issue,opened,10527,"Proposal: on a PR that moves fullsend_ref, report what the releases change for this repository's configuration",https://github.com/fullsend-ai/fullsend/issues/10527
+2026-12-15,fullsend,issue,opened,10525,"LADDER.md: count an objection withdrawal whenever it is posted, including in or after the `/fs-code` comment",https://github.com/fullsend-ai/fullsend/issues/10525
+2026-12-15,fullsend,issue,opened,10523,"jira: triage-added ready-to-code label does not hand off to code under actor authorization",https://github.com/fullsend-ai/fullsend/issues/10523
+2026-12-15,fullsend,issue,opened,10521,"test(issues): cover Jira move review seams from #10481",https://github.com/fullsend-ai/fullsend/issues/10521
+2026-12-15,fullsend,issue,opened,10519,"Jira comment creation fails with HTTP 400 for Fullsend marker properties",https://github.com/fullsend-ai/fullsend/issues/10519
+2026-12-15,fullsend,issue,opened,10518,"post-review.sh fails with jq parse error on agent-result.json although the review agent succeeded (exit 0, validation passed) — review silently dropped",https://github.com/fullsend-ai/fullsend/issues/10518
+2026-12-15,fullsend,issue,opened,10517,"site-deploy: wrangler version check prints the raw lockfile value in its ::error:: workflow command",https://github.com/fullsend-ai/fullsend/issues/10517
+2026-12-15,fullsend,issue,opened,10516,"site-deploy: wrangler version check exits with a raw TypeError when wrangler is missing from the lockfile",https://github.com/fullsend-ai/fullsend/issues/10516
+2026-12-15,fullsend,issue,opened,10515,"site-deploy: wrangler version check writes the lockfile value to GITHUB_OUTPUT without validating it",https://github.com/fullsend-ai/fullsend/issues/10515
+2026-12-15,fullsend,issue,opened,10513,"Burst of concurrent dispatches: several review sandboxes fail the GitHub API pre-flight check at once (latest release v0.59.0 predates the #10317 retry)",https://github.com/fullsend-ai/fullsend/issues/10513
+2026-12-15,fullsend,issue,opened,10512,"fullsend_ref pin on a GitLab-only install fails hard: try an anonymous upstream read before reporting the schema unknown",https://github.com/fullsend-ai/fullsend/issues/10512
+2026-12-15,fullsend,issue,opened,10509,"Flip controlImageLatestPublished after v0.60.0 publishes fullsend-control:latest",https://github.com/fullsend-ai/fullsend/issues/10509
+2026-12-15,fullsend,issue,opened,10508,"Cover quoted keys with = and other small gaps in the secret redaction patterns",https://github.com/fullsend-ai/fullsend/issues/10508
+2026-12-15,fullsend,issue,opened,10507,"Redact Claude, pi and OpenCode transcripts when they are downloaded",https://github.com/fullsend-ai/fullsend/issues/10507
+2026-12-15,fullsend,issue,opened,10506,"Mask the rest of a field value wrapped over several lines in agent CLI stderr",https://github.com/fullsend-ai/fullsend/issues/10506
+2026-12-15,fullsend,issue,opened,10505,"Redact unquoted Cookie, Set-Cookie, x-goog-api-key and x-amz-security-token header values in debug output",https://github.com/fullsend-ai/fullsend/issues/10505
+2026-12-15,fullsend,issue,closed,10519,"Jira comment creation fails with HTTP 400 for Fullsend marker properties",https://github.com/fullsend-ai/fullsend/issues/10519
+2026-12-15,fullsend,issue,closed,10503,"fullsend-control has no :latest tag",https://github.com/fullsend-ai/fullsend/issues/10503
+2026-12-15,fullsend,issue,closed,10495,"Keep agent CLI debug output and stderr redacted, and keep download working files out of saved logs and artifacts",https://github.com/fullsend-ai/fullsend/issues/10495
+2026-12-15,fullsend,issue,closed,10487,"docs: role request instructions in LADDER.md do not point to ""Making your case""",https://github.com/fullsend-ai/fullsend/issues/10487
+2026-12-15,fullsend,issue,closed,10444,"Provision the temporary GCP-backed pre-prod mint",https://github.com/fullsend-ai/fullsend/issues/10444
+2026-12-15,fullsend,issue,closed,10406,"docs: describe the cycle-time-limit failure in the Jira integration guide",https://github.com/fullsend-ai/fullsend/issues/10406
+2026-12-15,fullsend,issue,closed,10403,"jirapoll: move the ADR 0085 time-limit tests out of poller_idle_test.go and take the wall clock out of them",https://github.com/fullsend-ai/fullsend/issues/10403
+2026-12-15,fullsend,issue,closed,10392,"Jira tests: build the label-added test events from a normative example",https://github.com/fullsend-ai/fullsend/issues/10392
+2026-12-15,fullsend,issue,closed,9997,"sandbox: bump pi-inference-gateway to v0.3.1",https://github.com/fullsend-ai/fullsend/issues/9997
+2026-12-15,fullsend,issue,closed,9885,"Add an in-place migration command for legacy tracker configuration",https://github.com/fullsend-ai/fullsend/issues/9885
+2026-12-15,fullsend,issue,closed,9746,"jira-poll on GitHub: a hand-off that does not reach the dispatch job loses the whole batch, and the run stays green",https://github.com/fullsend-ai/fullsend/issues/9746
+2026-12-15,fullsend,issue,closed,9389,"ADR: let a bot-added label start agents on Jira",https://github.com/fullsend-ai/fullsend/issues/9389
+2026-12-15,fullsend,issue,closed,841,"Expand .gitignore with missing language-specific patterns",https://github.com/fullsend-ai/fullsend/issues/841
+2026-12-15,fullsend,issue,closed,545,"CI: avoid duplicate npm installs in site-deploy vs build job",https://github.com/fullsend-ai/fullsend/issues/545
+2026-12-15,rfe-creator,pr,opened,{,"",
+2026-12-15,rfe-creator,pr,opened,"message": "API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID B802:25DA3A:29660B:76B76E:6B21ECDC and timestamp 2026-12-16 01:43:56 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\/\/docs.github.com\/en\/site-policy\/github-terms\/github-terms-of-service)",,"",
+2026-12-15,rfe-creator,pr,opened,"documentation_url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",,"",
+2026-12-15,rfe-creator,pr,opened,"status": "403","",
+2026-12-15,rfe-creator,pr,opened,},"",
