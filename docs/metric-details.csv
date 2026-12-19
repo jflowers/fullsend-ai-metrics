@@ -18298,3 +18298,33 @@ date,repo,type,event,number,title,url
 2026-12-15,rfe-creator,pr,opened,},"",
 2026-12-15,orgpulse,pr,opened,32,"Improve RFE Journey dashboard and Jira compatibility",https://github.com/fullsend-ai/orgpulse/pull/32
 2026-12-15,orgpulse,pr,opened,31,"feat(dashboards): authorize scoped dashboard groups",https://github.com/fullsend-ai/orgpulse/pull/31
+2026-12-18,coverport,pr,opened,215,"docs: update skill links for the fullsend-ai move",https://github.com/fullsend-ai/coverport/pull/215
+2026-12-18,fullsend,pr,opened,10642,"ci(#10407): report a failed poll in the Jira poll batch check",https://github.com/fullsend-ai/fullsend/pull/10642
+2026-12-18,fullsend,pr,opened,10641,"test(jirapoll): rename tests to the TestXxx_Description pattern",https://github.com/fullsend-ai/fullsend/pull/10641
+2026-12-18,fullsend,pr,opened,10640,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,opened,10635,"feat(gitlab): fold superseded agent result comments",https://github.com/fullsend-ai/fullsend/pull/10635
+2026-12-18,fullsend,pr,opened,10634,"fix(#10612): accept GitLab work item URLs in label changes",https://github.com/fullsend-ai/fullsend/pull/10634
+2026-12-18,fullsend,pr,opened,10633,"chore(#10632): drop inert CODE_ALLOWED_TARGET_BRANCHES host defaults",https://github.com/fullsend-ai/fullsend/pull/10633
+2026-12-18,fullsend,pr,opened,10631,"feat(issues)!: add atomic Jira rich-text edits and require unique enabled select options",https://github.com/fullsend-ai/fullsend/pull/10631
+2026-12-18,fullsend,pr,opened,10630,"chore(deps): update dependency @anthropic-ai/claude-code to v2.1.353",https://github.com/fullsend-ai/fullsend/pull/10630
+2026-12-18,fullsend,pr,merged,10640,"ci(#10408): give each batch-check record job only its own digest",https://github.com/fullsend-ai/fullsend/pull/10640
+2026-12-18,fullsend,pr,merged,10624,"feat(jirapoll)!: let bot-added labels start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10624
+2026-12-18,fullsend,pr,merged,10607,"fix(#10594): avoid Jira label catalog scan in add-label",https://github.com/fullsend-ai/fullsend/pull/10607
+2026-12-18,fullsend,pr,merged,10524,"feat(#1715)!: skip automatic review when a draft PR is opened or pushed",https://github.com/fullsend-ai/fullsend/pull/10524
+2026-12-18,fullsend,pr,merged,10458,"refactor(#10369): bound the cleanup's preparatory forge reads",https://github.com/fullsend-ai/fullsend/pull/10458
+2026-12-18,fullsend,pr,merged,10329,"feat(#7421): enforce the GitLab fullsend-fix opt-in gate",https://github.com/fullsend-ai/fullsend/pull/10329
+2026-12-18,fullsend,issue,opened,10639,"inference provision and status: take many repos, or a repos.yaml, in one run",https://github.com/fullsend-ai/fullsend/issues/10639
+2026-12-18,fullsend,issue,opened,10638,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,opened,10637,"forceRemoveAll attempts to chmod parent when download target is missing",https://github.com/fullsend-ai/fullsend/issues/10637
+2026-12-18,fullsend,issue,opened,10636,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,opened,10632,"CODE_ALLOWED_TARGET_BRANCHES: '' defaults in the dispatch workflow, GitLab template and local-run docs go stale once agents#2528 lands",https://github.com/fullsend-ai/fullsend/issues/10632
+2026-12-18,fullsend,issue,closed,10638,"Seed the job's OIDC assertion into the sandbox jira provider for secretless repositories (ADR 0181)",https://github.com/fullsend-ai/fullsend/issues/10638
+2026-12-18,fullsend,issue,closed,10636,"Cut a release that includes canonical fs:* label routing in reusable-dispatch.yml",https://github.com/fullsend-ai/fullsend/issues/10636
+2026-12-18,fullsend,issue,closed,10623,"Resolve artifact-staging scope for PR #10085",https://github.com/fullsend-ai/fullsend/issues/10623
+2026-12-18,fullsend,issue,closed,10620,"Track snapshot-based CI artifact uploads separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10620
+2026-12-18,fullsend,issue,closed,10619,"Track per-file size limits for artifact staging separately from #5705",https://github.com/fullsend-ai/fullsend/issues/10619
+2026-12-18,fullsend,issue,closed,10594,"fullsend issues add-label --only-if-exists hits 'list labels: pagination limit reached' on large Jira Cloud tenants and runs LabelExists before checking existing issue labels",https://github.com/fullsend-ai/fullsend/issues/10594
+2026-12-18,fullsend,issue,closed,10523,"jira: triage-added ready-to-code label does not hand off to code under actor authorization",https://github.com/fullsend-ai/fullsend/issues/10523
+2026-12-18,fullsend,issue,closed,10408,"jira-poll-batch-check-dispatch: pass each record job only its own digest",https://github.com/fullsend-ai/fullsend/issues/10408
+2026-12-18,fullsend,issue,closed,10369,"Bound the behaviour cleanup's preparatory forge reads by the cleanup context",https://github.com/fullsend-ai/fullsend/issues/10369
+2026-12-18,fullsend,issue,closed,7421,"Track the GitLab fullsend-fix human-opt-in parity gap as its own issue instead of only in docs/agents/fix.md",https://github.com/fullsend-ai/fullsend/issues/7421
