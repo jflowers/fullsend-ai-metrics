@@ -18369,3 +18369,30 @@ date,repo,type,event,number,title,url
 2026-12-20,fullsend,issue,closed,10259,"pi runtime: mirror GOOGLE_CLOUD_PROJECT from ANTHROPIC_VERTEX_PROJECT_ID for google-vertex provider in buildPiRunCommand",https://github.com/fullsend-ai/fullsend/issues/10259
 2026-12-20,fullsend,issue,closed,9913,"docs/cli: move the poll, dispatch and lock reference out of single table rows",https://github.com/fullsend-ai/fullsend/issues/9913
 2026-12-20,fullsend,issue,closed,9794,"GitLab pipeline-var gates: distinguish role-unreported, read-failed, and opt-in-not-set errors",https://github.com/fullsend-ai/fullsend/issues/9794
+2026-12-21,coverport,pr,opened,217,"chore(deps): bump ubi9/go-toolset from 1.27.4 to 9.9 in /cli",https://github.com/fullsend-ai/coverport/pull/217
+2026-12-21,coverport,pr,opened,216,"chore(deps): bump the kubernetes group in /cli with 3 updates",https://github.com/fullsend-ai/coverport/pull/216
+2026-12-21,fullsend,pr,opened,10668,"fix(#10667): extract runner image tool archives as root",https://github.com/fullsend-ai/fullsend/pull/10668
+2026-12-21,fullsend,pr,opened,10666,"ci(e2e): rebalance the emulator behaviour shards on measured time",https://github.com/fullsend-ai/fullsend/pull/10666
+2026-12-21,fullsend,pr,opened,10665,"feat(review)!: publish a dedicated review status and reduce PR checks",https://github.com/fullsend-ai/fullsend/pull/10665
+2026-12-21,fullsend,pr,opened,10662,"feat(integration): expose journal digests and Jira event provenance",https://github.com/fullsend-ai/fullsend/pull/10662
+2026-12-21,fullsend,pr,opened,10661,"docs(#10660): document version-bump rules and release policy scope",https://github.com/fullsend-ai/fullsend/pull/10661
+2026-12-21,fullsend,pr,opened,10658,"docs(adr): define per-agent trigger modes",https://github.com/fullsend-ai/fullsend/pull/10658
+2026-12-21,fullsend,pr,opened,10657,"fix(#9368): name read:jira-user when the OAuth preflight is refused",https://github.com/fullsend-ai/fullsend/pull/10657
+2026-12-21,fullsend,pr,opened,10656,"fix(#9989): keep an intentional fix skip from failing the check",https://github.com/fullsend-ai/fullsend/pull/10656
+2026-12-21,fullsend,pr,merged,10668,"fix(#10667): extract runner image tool archives as root",https://github.com/fullsend-ai/fullsend/pull/10668
+2026-12-21,fullsend,pr,merged,10654,"feat(mint): accept explicit app IDs for PEM bootstrap",https://github.com/fullsend-ai/fullsend/pull/10654
+2026-12-21,fullsend,pr,merged,10651,"docs(jira): list the OAuth scopes the poller and label edit need",https://github.com/fullsend-ai/fullsend/pull/10651
+2026-12-21,fullsend,pr,merged,10649,"docs(#7131): add an upgrade guide with per-release migration notes",https://github.com/fullsend-ai/fullsend/pull/10649
+2026-12-21,fullsend,pr,merged,10608,"feat(#10532): add --changed-from to repos install",https://github.com/fullsend-ai/fullsend/pull/10608
+2026-12-21,fullsend,pr,merged,10476,"fix(#10474): replace the sandbox after a DNS pre-flight failure",https://github.com/fullsend-ai/fullsend/pull/10476
+2026-12-21,fullsend,issue,opened,10667,"runner image: install downloaded tools owned by root",https://github.com/fullsend-ai/fullsend/issues/10667
+2026-12-21,fullsend,issue,opened,10664,"Functional test results for fork PRs are reported to the target branch head instead of the PR",https://github.com/fullsend-ai/fullsend/issues/10664
+2026-12-21,fullsend,issue,opened,10663,"Replace noisy Slack review pings with a scoped maintainer PR review rotation",https://github.com/fullsend-ai/fullsend/issues/10663
+2026-12-21,fullsend,issue,opened,10660,"Document version-bump rules and release policy scope for CLI binary vs scaffold templates",https://github.com/fullsend-ai/fullsend/issues/10660
+2026-12-21,fullsend,issue,opened,10659,"Decide release cadence, trigger, quality gates, and release-agent ownership",https://github.com/fullsend-ai/fullsend/issues/10659
+2026-12-21,fullsend,issue,opened,10655,"jira-poll: a label set when an issue is created never starts a label-triggered agent",https://github.com/fullsend-ai/fullsend/issues/10655
+2026-12-21,fullsend,issue,closed,10667,"runner image: install downloaded tools owned by root",https://github.com/fullsend-ai/fullsend/issues/10667
+2026-12-21,fullsend,issue,closed,10532,"repos install: select only the repositories whose configuration changed",https://github.com/fullsend-ai/fullsend/issues/10532
+2026-12-21,fullsend,issue,closed,10474,"Agent dispatch jobs fail outright when a sandbox cannot resolve api.github.com",https://github.com/fullsend-ai/fullsend/issues/10474
+2026-12-21,fullsend,issue,closed,7131,"docs: create upgrade/migration guide template for fullsend releases",https://github.com/fullsend-ai/fullsend/issues/7131
+2026-12-21,fullsend,issue,closed,5509,"ci: add static analysis for agent configurations (harness-eval)",https://github.com/fullsend-ai/fullsend/issues/5509
