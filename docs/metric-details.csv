@@ -18396,3 +18396,35 @@ date,repo,type,event,number,title,url
 2026-12-21,fullsend,issue,closed,10474,"Agent dispatch jobs fail outright when a sandbox cannot resolve api.github.com",https://github.com/fullsend-ai/fullsend/issues/10474
 2026-12-21,fullsend,issue,closed,7131,"docs: create upgrade/migration guide template for fullsend releases",https://github.com/fullsend-ai/fullsend/issues/7131
 2026-12-21,fullsend,issue,closed,5509,"ci: add static analysis for agent configurations (harness-eval)",https://github.com/fullsend-ai/fullsend/issues/5509
+2026-12-22,fullsend,pr,opened,10692,"feat(#10683): add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/pull/10692
+2026-12-22,fullsend,pr,opened,10691,"chore(#10690): allow synthetic test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/pull/10691
+2026-12-22,fullsend,pr,opened,10688,"docs(upgrading): add v0.60.0 migration notes",https://github.com/fullsend-ai/fullsend/pull/10688
+2026-12-22,fullsend,pr,opened,10687,"docs(adr): 0181 resolve the submission destination per work item",https://github.com/fullsend-ai/fullsend/pull/10687
+2026-12-22,fullsend,pr,opened,10684,"ci(e2e): report which behaviour scenarios a change can affect",https://github.com/fullsend-ai/fullsend/pull/10684
+2026-12-22,fullsend,pr,opened,10682,"feat(repos): preview repos.yaml changes in a pull request comment",https://github.com/fullsend-ai/fullsend/pull/10682
+2026-12-22,fullsend,pr,opened,10681,"feat(repos): propose workflow upgrades from a fork with --scaffold-only",https://github.com/fullsend-ai/fullsend/pull/10681
+2026-12-22,fullsend,pr,opened,10680,"fix(#9959): recognize shared GitHub Actions secrets for OpenAI",https://github.com/fullsend-ai/fullsend/pull/10680
+2026-12-22,fullsend,pr,opened,10670,"fix(#10669): keep /usr owned by root when installing podman",https://github.com/fullsend-ai/fullsend/pull/10670
+2026-12-22,fullsend,pr,merged,10670,"fix(#10669): keep /usr owned by root when installing podman",https://github.com/fullsend-ai/fullsend/pull/10670
+2026-12-22,fullsend,pr,merged,10662,"feat(integration): expose journal digests and Jira event provenance",https://github.com/fullsend-ai/fullsend/pull/10662
+2026-12-22,fullsend,pr,merged,9139,"fix(#9135): keep config.yaml layout in agent add/set/update/remove",https://github.com/fullsend-ai/fullsend/pull/9139
+2026-12-22,fullsend,pr,merged,9138,"fix(#9137)!: resolve tags in agent add and error on unknown refs",https://github.com/fullsend-ai/fullsend/pull/9138
+2026-12-22,fullsend,issue,opened,10690,"Allow the made-up test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/issues/10690
+2026-12-22,fullsend,issue,opened,10689,"docs(upgrading): v0.60.0 rollback guidance omits the label compatibility constraint",https://github.com/fullsend-ai/fullsend/issues/10689
+2026-12-22,fullsend,issue,opened,10686,"Add uvx, pinact and golangci-lint to the code image",https://github.com/fullsend-ai/fullsend/issues/10686
+2026-12-22,fullsend,issue,opened,10685,"Prepare pre-commit hook tools with one repository setup command",https://github.com/fullsend-ai/fullsend/issues/10685
+2026-12-22,fullsend,issue,opened,10683,"Add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/issues/10683
+2026-12-22,fullsend,issue,opened,10679,"manifest protection: sanitize the ruleset name in progress and JSON output",https://github.com/fullsend-ai/fullsend/issues/10679
+2026-12-22,fullsend,issue,opened,10678,"code owners checks: run forge errors through safeAPIError like the ruleset calls",https://github.com/fullsend-ai/fullsend/issues/10678
+2026-12-22,fullsend,issue,opened,10677,"manifest protection: URL manifests report met with nothing to protect",https://github.com/fullsend-ai/fullsend/issues/10677
+2026-12-22,fullsend,issue,opened,10676,"docs: explain the no-self-heal behavior of --require-manifest-protection",https://github.com/fullsend-ai/fullsend/issues/10676
+2026-12-22,fullsend,issue,opened,10675,"converge: distinguish code owner changes from ordinary writes in output",https://github.com/fullsend-ai/fullsend/issues/10675
+2026-12-22,fullsend,issue,opened,10674,"repos status: warn on an orphaned fullsend managed code owners block",https://github.com/fullsend-ai/fullsend/issues/10674
+2026-12-22,fullsend,issue,opened,10673,"manifest protection: inert code owners entries in multi-repo manifests still report met",https://github.com/fullsend-ai/fullsend/issues/10673
+2026-12-22,fullsend,issue,opened,10672,"repos status: plan the code owners file once per repository",https://github.com/fullsend-ai/fullsend/issues/10672
+2026-12-22,fullsend,issue,opened,10671,"manifest protection: fold bypass_actors into the gate's bypass test if the installer can read it",https://github.com/fullsend-ai/fullsend/issues/10671
+2026-12-22,fullsend,issue,opened,10669,"install-podman.sh changes the owner of /usr on the runner",https://github.com/fullsend-ai/fullsend/issues/10669
+2026-12-22,fullsend,issue,closed,10669,"install-podman.sh changes the owner of /usr on the runner",https://github.com/fullsend-ai/fullsend/issues/10669
+2026-12-22,fullsend,issue,closed,9137,"agent add cannot resolve tags: silently pins the default branch instead of the requested release",https://github.com/fullsend-ai/fullsend/issues/9137
+2026-12-22,fullsend,issue,closed,9135,"agent add rewrites the whole config.yaml, deleting every comment",https://github.com/fullsend-ai/fullsend/issues/9135
+2026-12-22,rfe-creator,pr,closed,127,"[DO_NOT_MERGE] Rename eval workflow to match other workflow name format",https://github.com/fullsend-ai/rfe-creator/pull/127
