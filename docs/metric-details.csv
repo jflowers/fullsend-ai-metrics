@@ -18428,3 +18428,57 @@ date,repo,type,event,number,title,url
 2026-12-22,fullsend,issue,closed,9137,"agent add cannot resolve tags: silently pins the default branch instead of the requested release",https://github.com/fullsend-ai/fullsend/issues/9137
 2026-12-22,fullsend,issue,closed,9135,"agent add rewrites the whole config.yaml, deleting every comment",https://github.com/fullsend-ai/fullsend/issues/9135
 2026-12-22,rfe-creator,pr,closed,127,"[DO_NOT_MERGE] Rename eval workflow to match other workflow name format",https://github.com/fullsend-ai/rfe-creator/pull/127
+2026-12-23,fullsend,pr,opened,10724,"ci(mint): always enable DNS replacement for approved mint targets",https://github.com/fullsend-ai/fullsend/pull/10724
+2026-12-23,fullsend,pr,opened,10723,"ci(#10722): declare prod App ID variables in safe-settings",https://github.com/fullsend-ai/fullsend/pull/10723
+2026-12-23,fullsend,pr,opened,10721,"docs(adr): 184 configuration groups become skills",https://github.com/fullsend-ai/fullsend/pull/10721
+2026-12-23,fullsend,pr,opened,10718,"feat(repos): track installation drift in one GitHub issue",https://github.com/fullsend-ai/fullsend/pull/10718
+2026-12-23,fullsend,pr,opened,10714,"docs(adr): 183 one configuration group, one declaration",https://github.com/fullsend-ai/fullsend/pull/10714
+2026-12-23,fullsend,pr,opened,10713,"docs: say post-review.sh enforces protected paths",https://github.com/fullsend-ai/fullsend/pull/10713
+2026-12-23,fullsend,pr,opened,10712,"docs(#10379): bind ADR 0101 apply to the caller and manifest push",https://github.com/fullsend-ai/fullsend/pull/10712
+2026-12-23,fullsend,pr,opened,10711,"docs(#10343): add ADR 0113 for verifying installer prerequisites by installer bypass status",https://github.com/fullsend-ai/fullsend/pull/10711
+2026-12-23,fullsend,pr,opened,10710,"docs(#10381): state ADR 0101 bootstrap prerequisite for the caller",https://github.com/fullsend-ai/fullsend/pull/10710
+2026-12-23,fullsend,pr,opened,10709,"docs(#10383): require a verified CLI for ADR 0101 managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-23,fullsend,pr,opened,10697,"fix(repos): preserve existing extended GitLab input contracts",https://github.com/fullsend-ai/fullsend/pull/10697
+2026-12-23,fullsend,pr,opened,10696,"feat(#10534): accept a tag or branch in agent update, add --all",https://github.com/fullsend-ai/fullsend/pull/10696
+2026-12-23,fullsend,pr,opened,10695,"feat(#10260): warn on unexported .env.d drop-in assignments",https://github.com/fullsend-ai/fullsend/pull/10695
+2026-12-23,fullsend,pr,opened,10694,"docs(adr): let labels set at issue creation start agents on Jira",https://github.com/fullsend-ai/fullsend/pull/10694
+2026-12-23,fullsend,pr,opened,10693,"test(#10428): apply label edits in jiramock",https://github.com/fullsend-ai/fullsend/pull/10693
+2026-12-23,fullsend,pr,merged,10723,"ci(#10722): declare prod App ID variables in safe-settings",https://github.com/fullsend-ai/fullsend/pull/10723
+2026-12-23,fullsend,pr,merged,10713,"docs: say post-review.sh enforces protected paths",https://github.com/fullsend-ai/fullsend/pull/10713
+2026-12-23,fullsend,pr,merged,10693,"test(#10428): apply label edits in jiramock",https://github.com/fullsend-ai/fullsend/pull/10693
+2026-12-23,fullsend,pr,merged,10692,"feat(#10683): add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/pull/10692
+2026-12-23,fullsend,pr,merged,10691,"chore(#10690): allow synthetic test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/pull/10691
+2026-12-23,fullsend,pr,merged,10681,"feat(repos): propose workflow upgrades from a fork with --scaffold-only",https://github.com/fullsend-ai/fullsend/pull/10681
+2026-12-23,fullsend,pr,merged,10140,"feat(#10006): mark a cost the runtime did not report",https://github.com/fullsend-ai/fullsend/pull/10140
+2026-12-23,fullsend,pr,merged,9621,"fix(#8514): skip sign-off trailer under GitHub App installation tokens",https://github.com/fullsend-ai/fullsend/pull/9621
+2026-12-23,fullsend,pr,closed,10710,"docs(#10381): state ADR 0101 bootstrap prerequisite for the caller",https://github.com/fullsend-ai/fullsend/pull/10710
+2026-12-23,fullsend,issue,opened,10722,"safe-settings deletes prod mint App ID variables and breaks Deploy Mint",https://github.com/fullsend-ai/fullsend/issues/10722
+2026-12-23,fullsend,issue,opened,10720,"On GitHub, the fix agent refuses every pull request that comes from a fork",https://github.com/fullsend-ai/fullsend/issues/10720
+2026-12-23,fullsend,issue,opened,10719,"Verify team code owners in the manifest protection check",https://github.com/fullsend-ai/fullsend/issues/10719
+2026-12-23,fullsend,issue,opened,10717,"Behaviour suite runs every scenario on every change; select scenarios by the code areas a change touches",https://github.com/fullsend-ai/fullsend/issues/10717
+2026-12-23,fullsend,issue,opened,10716,"Cut the next CLI release that includes repos install --scaffold-only",https://github.com/fullsend-ai/fullsend/issues/10716
+2026-12-23,fullsend,issue,opened,10715,"Verify a non-admin release upgrade from a fork with repos install --scaffold-only",https://github.com/fullsend-ai/fullsend/issues/10715
+2026-12-23,fullsend,issue,opened,10708,"Add repos init to open the first GitHub install PR",https://github.com/fullsend-ai/fullsend/issues/10708
+2026-12-23,fullsend,issue,opened,10707,"Apply reviewed repos.yaml changes on merge and open the manifest write-back PR",https://github.com/fullsend-ai/fullsend/issues/10707
+2026-12-23,fullsend,issue,opened,10706,"Mint a repository-scoped installer/write token for GitHub apply",https://github.com/fullsend-ai/fullsend/issues/10706
+2026-12-23,fullsend,issue,opened,10705,"Oversize transcript lines lose key-derived redaction on the live output tee",https://github.com/fullsend-ai/fullsend/issues/10705
+2026-12-23,fullsend,issue,opened,10704,"codeowners.go: live-file protection gate does not verify owner eligibility",https://github.com/fullsend-ai/fullsend/issues/10704
+2026-12-23,fullsend,issue,opened,10703,"codeowners.go: ComponentAction detail renders ""addd "" when the CODEOWNERS file is created",https://github.com/fullsend-ai/fullsend/issues/10703
+2026-12-23,fullsend,issue,opened,10702,"codeowners.go: convergeCodeOwnersFile progress message hardcodes ""Updating"" for created files",https://github.com/fullsend-ai/fullsend/issues/10702
+2026-12-23,fullsend,issue,opened,10701,"codeowners.go: managed workflow patterns miss the fullsend.yml shim path",https://github.com/fullsend-ai/fullsend/issues/10701
+2026-12-23,fullsend,issue,opened,10700,"codeowners.go: managed block rewrite changes GitLab section membership for trailing user entries",https://github.com/fullsend-ai/fullsend/issues/10700
+2026-12-23,fullsend,issue,opened,10699,"codeowners.go: codeOwnersLocations doc comment misstates GitLab lookup order",https://github.com/fullsend-ai/fullsend/issues/10699
+2026-12-23,fullsend,issue,opened,10698,"codeowners.go: doc comment references nonexistent codeOwnerPattern identifier",https://github.com/fullsend-ai/fullsend/issues/10698
+2026-12-23,fullsend,issue,closed,10722,"safe-settings deletes prod mint App ID variables and breaks Deploy Mint",https://github.com/fullsend-ai/fullsend/issues/10722
+2026-12-23,fullsend,issue,closed,10703,"codeowners.go: ComponentAction detail renders ""addd "" when the CODEOWNERS file is created",https://github.com/fullsend-ai/fullsend/issues/10703
+2026-12-23,fullsend,issue,closed,10702,"codeowners.go: convergeCodeOwnersFile progress message hardcodes ""Updating"" for created files",https://github.com/fullsend-ai/fullsend/issues/10702
+2026-12-23,fullsend,issue,closed,10700,"codeowners.go: managed block rewrite changes GitLab section membership for trailing user entries",https://github.com/fullsend-ai/fullsend/issues/10700
+2026-12-23,fullsend,issue,closed,10699,"codeowners.go: codeOwnersLocations doc comment misstates GitLab lookup order",https://github.com/fullsend-ai/fullsend/issues/10699
+2026-12-23,fullsend,issue,closed,10698,"codeowners.go: doc comment references nonexistent codeOwnerPattern identifier",https://github.com/fullsend-ai/fullsend/issues/10698
+2026-12-23,fullsend,issue,closed,10690,"Allow the made-up test credentials in .gitleaks.toml",https://github.com/fullsend-ai/fullsend/issues/10690
+2026-12-23,fullsend,issue,closed,10683,"Add opt-in DNS replacement to Cloudflare mint deploys",https://github.com/fullsend-ai/fullsend/issues/10683
+2026-12-23,fullsend,issue,closed,10650,"mint deploy: investigate GitHub App ID lookup 403 with Actions token",https://github.com/fullsend-ai/fullsend/issues/10650
+2026-12-23,fullsend,issue,closed,10428,"jiramock: apply label edits so tests can check an issue's labels",https://github.com/fullsend-ai/fullsend/issues/10428
+2026-12-23,fullsend,issue,closed,10006,"telemetry: a cost the runtime didn't report looks the same as a real $0",https://github.com/fullsend-ai/fullsend/issues/10006
+2026-12-23,fullsend,issue,closed,8514,"repos install: sign-off cannot run under a GitHub App installation token",https://github.com/fullsend-ai/fullsend/issues/8514
+2026-12-23,fullsend,issue,closed,6822,"Filter low-severity findings from review runs in this repository",https://github.com/fullsend-ai/fullsend/issues/6822
