@@ -18520,3 +18520,5 @@ date,repo,type,event,number,title,url
 2026-12-25,fullsend,issue,opened,10737,"repos: recognize shared GitHub organization secrets for Vertex WIF and inference gateway",https://github.com/fullsend-ai/fullsend/issues/10737
 2026-12-25,fullsend,issue,opened,10736,"issues move: enforce allowed_targets on --source for GitHub and GitLab",https://github.com/fullsend-ai/fullsend/issues/10736
 2026-12-25,fullsend,issue,closed,10733,"GitLab install: an open MR from an unreadable fork blocks updating the scaffold branch",https://github.com/fullsend-ai/fullsend/issues/10733
+2026-12-26,fullsend,pr,opened,10750,"chore(deps): update actions/create-github-app-token digest to acaece7",https://github.com/fullsend-ai/fullsend/pull/10750
+2026-12-26,fullsend,pr,merged,10559,"chore(deps): update experiments digest to b26ec70",https://github.com/fullsend-ai/fullsend/pull/10559
