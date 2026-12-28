@@ -67203,3 +67203,6 @@ datetime,bot,repo,item,url,is_rework
 2026-12-25T06:48:10Z,github-actions[bot],agents,1609,https://github.com/fullsend-ai/agents/issues/1609,false
 2026-12-25T21:19:54Z,qodo-code-review[bot],agent-eval-harness,376,https://github.com/fullsend-ai/agent-eval-harness/pull/376,false
 2026-12-25T21:20:52Z,qodo-code-review[bot],agent-eval-harness,376,https://github.com/fullsend-ai/agent-eval-harness/pull/376,false
+2026-12-27T10:35:40Z,fullsend-ai-review[bot],strat-creator-evals,10,https://github.com/fullsend-ai/strat-creator-evals/pull/10,false
+2026-12-27T10:41:59Z,fullsend-ai-review[bot],strat-creator-evals,10,https://github.com/fullsend-ai/strat-creator-evals/pull/10,false
+2026-12-27T10:42:15Z,fullsend-ai-review[bot],strat-creator-evals,10,https://github.com/fullsend-ai/strat-creator-evals/pull/10,false

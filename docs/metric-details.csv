@@ -18522,3 +18522,11 @@ date,repo,type,event,number,title,url
 2026-12-25,fullsend,issue,closed,10733,"GitLab install: an open MR from an unreadable fork blocks updating the scaffold branch",https://github.com/fullsend-ai/fullsend/issues/10733
 2026-12-26,fullsend,pr,opened,10750,"chore(deps): update actions/create-github-app-token digest to acaece7",https://github.com/fullsend-ai/fullsend/pull/10750
 2026-12-26,fullsend,pr,merged,10559,"chore(deps): update experiments digest to b26ec70",https://github.com/fullsend-ai/fullsend/pull/10559
+2026-12-27,fullsend,pr,opened,10756,"ci(e2e): let a feature folder list the paths it covers",https://github.com/fullsend-ai/fullsend/pull/10756
+2026-12-27,fullsend,pr,opened,10755,"fix(repos): protect the shared repos caller in GitHub CODEOWNERS",https://github.com/fullsend-ai/fullsend/pull/10755
+2026-12-27,fullsend,pr,opened,10754,"test(e2e): group behaviour features by topic",https://github.com/fullsend-ai/fullsend/pull/10754
+2026-12-27,fullsend,pr,opened,10753,"ci(e2e): add a merge queue switch for the scenario selection",https://github.com/fullsend-ai/fullsend/pull/10753
+2026-12-27,fullsend,pr,opened,10752,"fix(#10751): widen default fetch retry window for transient errors",https://github.com/fullsend-ai/fullsend/pull/10752
+2026-12-27,fullsend,pr,merged,10709,"docs(#10383): add ADR 0185 requiring a verified CLI for managed apply",https://github.com/fullsend-ai/fullsend/pull/10709
+2026-12-27,fullsend,issue,opened,10751,"Harness dispatch fails after exhausting retries on transient raw GitHub 503s",https://github.com/fullsend-ai/fullsend/issues/10751
+2026-12-27,fullsend,issue,closed,10383,"ADR 0101: CLI release agreement with fullsend_ref is undefined for branch-pinned installs",https://github.com/fullsend-ai/fullsend/issues/10383
