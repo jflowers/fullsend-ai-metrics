@@ -18672,3 +18672,36 @@ date,repo,type,event,number,title,url
 2026-12-30,fullsend,issue,closed,10769,"Add opt-in forge-qualified GitHub identities to fullsend inference provision",https://github.com/fullsend-ai/fullsend/issues/10769
 2026-12-30,fullsend,issue,closed,10729,"CLI install actions wait 20 seconds on an expected 404 for every commit SHA",https://github.com/fullsend-ai/fullsend/issues/10729
 2026-12-30,fullsend,issue,closed,10372,"repos install: add code owners entries for repos.yaml and check the ruleset before privileged apply",https://github.com/fullsend-ai/fullsend/issues/10372
+2026-12-31,fullsend,pr,opened,10851,"ci(#10802)!: enable WAF by default in mint workflow deploys",https://github.com/fullsend-ai/fullsend/pull/10851
+2026-12-31,fullsend,pr,opened,10850,"feat(jira): add shared_jira so repositories that share a Jira project coordinate (9/9)",https://github.com/fullsend-ai/fullsend/pull/10850
+2026-12-31,fullsend,pr,opened,10849,"refactor(repofinder): read candidates and register repo-finder on the host (8/9)",https://github.com/fullsend-ai/fullsend/pull/10849
+2026-12-31,fullsend,pr,opened,10848,"refactor(jirapoll): keep private repository names out of shared Jira dispatch (7/9)",https://github.com/fullsend-ai/fullsend/pull/10848
+2026-12-31,fullsend,pr,opened,10847,"refactor(jirapoll): elect and lease one shared Jira lead for triage (6/9)",https://github.com/fullsend-ai/fullsend/pull/10847
+2026-12-31,fullsend,pr,opened,10846,"refactor(jirapoll): run code only in shared Jira targets (5/9)",https://github.com/fullsend-ai/fullsend/pull/10846
+2026-12-31,fullsend,pr,opened,10845,"refactor(jirapoll): read the ADR 0176 repository field (4/9)",https://github.com/fullsend-ai/fullsend/pull/10845
+2026-12-31,fullsend,pr,opened,10844,"refactor(jirapoll): register shared Jira candidates and find their steps (3/9)",https://github.com/fullsend-ai/fullsend/pull/10844
+2026-12-31,fullsend,pr,opened,10843,"refactor(jirapoll): let the poller add labels and post comments (2/9)",https://github.com/fullsend-ai/fullsend/pull/10843
+2026-12-31,fullsend,pr,opened,10842,"refactor(jirapoll): reserve shared Jira coordination labels (1/9)",https://github.com/fullsend-ai/fullsend/pull/10842
+2026-12-31,fullsend,pr,opened,10841,"chore(deps): update dependency sigstore/cosign to v3.1.7",https://github.com/fullsend-ai/fullsend/pull/10841
+2026-12-31,fullsend,pr,opened,10840,"fix(#10362): finalize lost agent status comments",https://github.com/fullsend-ai/fullsend/pull/10840
+2026-12-31,fullsend,pr,opened,10839,"docs(adr): clarify whose activity trigger modes check on fork PRs",https://github.com/fullsend-ai/fullsend/pull/10839
+2026-12-31,fullsend,pr,opened,10838,"docs(#10732): document repository review skills",https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,pr,opened,10837,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,opened,10836,"test(e2e): cover GitHub trigger modes for Review and Fix",https://github.com/fullsend-ai/fullsend/pull/10836
+2026-12-31,fullsend,pr,opened,10835,"ci(#10788): bound trace tunnel DNS waits",https://github.com/fullsend-ai/fullsend/pull/10835
+2026-12-31,fullsend,pr,opened,10834,"fix(#10833): enforce trigger modes in GitLab poll and webhook routing",https://github.com/fullsend-ai/fullsend/pull/10834
+2026-12-31,fullsend,pr,opened,10831,"chore(deps): update dependency sheeki03/tirith to v0.5.5",https://github.com/fullsend-ai/fullsend/pull/10831
+2026-12-31,fullsend,pr,merged,10838,"docs(#10732): document repository review skills",https://github.com/fullsend-ai/fullsend/pull/10838
+2026-12-31,fullsend,pr,merged,10837,"fix(#10800): handle nested Cloudflare 404 for WAF entrypoint",https://github.com/fullsend-ai/fullsend/pull/10837
+2026-12-31,fullsend,pr,merged,10830,"ci(#10799): add a WAF toggle to manual mint deployments",https://github.com/fullsend-ai/fullsend/pull/10830
+2026-12-31,fullsend,issue,opened,10833,"dispatch: enforce per-agent trigger modes in GitLab polling and webhook dispatch",https://github.com/fullsend-ai/fullsend/issues/10833
+2026-12-31,fullsend,issue,opened,10832,"repos: report when a repository running scheduled drift checks is no longer declared in repos.yaml",https://github.com/fullsend-ai/fullsend/issues/10832
+2026-12-31,fullsend,issue,closed,10801,"Manually deploy the PROD mint with WAF after pre-prod validation",https://github.com/fullsend-ai/fullsend/issues/10801
+2026-12-31,fullsend,issue,closed,10800,"Validate the WAF-enabled pre-prod mint deployment",https://github.com/fullsend-ai/fullsend/issues/10800
+2026-12-31,fullsend,issue,closed,10799,"Add an explicit WAF toggle to the mint deployment workflow",https://github.com/fullsend-ai/fullsend/issues/10799
+2026-12-31,fullsend,issue,closed,10732,"Review agent never loads a uniquely named repo skill",https://github.com/fullsend-ai/fullsend/issues/10732
+2026-12-31,.fullsend,pr,opened,{,"",
+2026-12-31,.fullsend,pr,opened,"message": "API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID 682A:1FA7:3B05FF2:A9390C5:6B37B396 and timestamp 2027-01-01 14:09:26 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https:\/\/docs.github.com\/en\/site-policy\/github-terms\/github-terms-of-service)",,"",
+2026-12-31,.fullsend,pr,opened,"documentation_url": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api#rate-limiting",,"",
+2026-12-31,.fullsend,pr,opened,"status": "403","",
+2026-12-31,.fullsend,pr,opened,},"",
